@@ -10,6 +10,8 @@ El mismo folio aparece en el **cuerpo del boleto** y en el **talón desprendible
 - Un PDF con varios boletos por hoja, listo para la imprenta o tu impresora.
 - Una ventana con vista previa para acomodar los folios sin tocar código.
 
+![Ventana del generador de boletos con la vista previa de la hoja de impresión](docs/captura.png)
+
 ---
 
 ## Inicio rápido (5 pasos)
