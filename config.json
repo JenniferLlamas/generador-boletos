@@ -4,7 +4,7 @@
   "end_number": 100,
   "digits": 4,
   "output_dir": "salida",
-  "template": "plantilla boleto.png",
+  "template": "plantillas/plantilla_boleto.png",
   "folio": {
     "font": "C:/Windows/Fonts/impact.ttf",
     "font_size": 34,

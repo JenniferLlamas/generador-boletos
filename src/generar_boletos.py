@@ -249,7 +249,8 @@ def generate(cfg: dict, root: Path,
 
 def main():
     parser = argparse.ArgumentParser(description="Genera boletos con folios consecutivos.")
-    parser.add_argument("--config", default="config.json", help="Ruta al archivo config.json")
+    parser.add_argument("--config", default=str(Path(__file__).resolve().parent.parent / "config.json"),
+                        help="Ruta al archivo config.json (por defecto, el de la raíz del proyecto)")
     parser.add_argument("--start", type=int, help="Folio inicial (sobrescribe config)")
     parser.add_argument("--end", type=int, help="Folio final (sobrescribe config)")
     parser.add_argument("--prefix", help="Prefijo del folio (sobrescribe config)")

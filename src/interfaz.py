@@ -33,14 +33,15 @@ APP_NAME = "Generador de boletos"
 
 
 def app_dir() -> Path:
-    """Carpeta del .exe (empaquetado) o de este script."""
+    """Carpeta del .exe (empaquetado) o raíz del proyecto (padre de src/)."""
     if getattr(sys, "frozen", False):
         return Path(sys.executable).resolve().parent
-    return Path(__file__).resolve().parent
+    return Path(__file__).resolve().parent.parent
 
 
 def resource_path(name: str) -> Path:
-    base = Path(getattr(sys, "_MEIPASS", Path(__file__).resolve().parent))
+    """Recurso empaquetado (dentro del .exe) o de la carpeta del proyecto."""
+    base = Path(getattr(sys, "_MEIPASS", Path(__file__).resolve().parent.parent))
     return base / name
 
 
@@ -50,7 +51,7 @@ DEFAULT_CONFIG = {
     "end_number": 100,
     "digits": 4,
     "output_dir": "salida",
-    "template": "plantilla_boleto.png",
+    "template": "plantillas/plantilla_boleto.png",
     "folio": {
         "font": "C:/Windows/Fonts/impact.ttf",
         "font_size": 34,
@@ -333,7 +334,7 @@ class MainWindow(QMainWindow):
         self.fonts = scan_fonts()
 
         self.resize(1400, 860)
-        icon = resource_path("icono.ico")
+        icon = resource_path("assets/icono.ico")
         if icon.exists():
             self.setWindowIcon(QIcon(str(icon)))
 
