@@ -1,0 +1,5 @@
+Pillow>=10.0.0
+reportlab>=4.0.0
+PySide6>=6.6
+# Solo para crear GeneradorBoletos.exe:
+# pyinstaller>=6.0

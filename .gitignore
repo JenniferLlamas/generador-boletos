@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Archivos generados
+salida/
+GeneradorBoletos.exe
+build/
+dist/
+*.spec

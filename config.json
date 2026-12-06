@@ -1,0 +1,45 @@
+{
+  "event_prefix": "RF6",
+  "start_number": 1,
+  "end_number": 100,
+  "digits": 4,
+  "output_dir": "salida",
+  "template": "plantilla boleto.png",
+  "folio": {
+    "font": "C:/Windows/Fonts/impact.ttf",
+    "font_size": 34,
+    "color": "#111111",
+    "stub": {
+      "center": [
+        0.9125,
+        0.8439
+      ],
+      "cover_box": [
+        0.8683,
+        0.8135,
+        0.9567,
+        0.8757
+      ],
+      "background": "#CE081B",
+      "color": "#FCF0D8",
+      "font_size": 46
+    },
+    "main": {
+      "center": [
+        0.0875,
+        0.8909
+      ],
+      "color": "#FCF0D8",
+      "font_size": 36
+    }
+  },
+  "print_pdf": {
+    "enabled": true,
+    "paper": "A4",
+    "orientation": "landscape",
+    "columns": 2,
+    "rows": 4,
+    "margin_mm": 5,
+    "gap_mm": 2
+  }
+}
